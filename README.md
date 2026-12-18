@@ -14,5 +14,4 @@ No IFRS, atuo como estagiário na Diretoria de Extensão e participo como bolsis
 
 [![Minha Plantinha de Commit — uma hortênsia que cresce com meus dias de atividade](assets/plantinha.svg)](https://github.com/vallad00s/plantinha-de-commit)
 
-_Um dia de cada vez. Pausas fazem parte do cultivo._
 <!-- plantinha-de-commit:end -->
