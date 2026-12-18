@@ -8,3 +8,11 @@ No IFRS, atuo como estagiário na Diretoria de Extensão e participo como bolsis
 - Acessibilidade digital e arquitetura da informação.
 - Tecnologias educacionais e cultura maker.
 - Sistemas para organização de processos institucionais.
+
+<!-- plantinha-de-commit:start -->
+## Meu jardim de código 🌱
+
+[![Minha Plantinha de Commit — uma hortênsia que cresce com meus dias de atividade](assets/plantinha.svg)](https://github.com/vallad00s/plantinha-de-commit)
+
+_Um dia de cada vez. Pausas fazem parte do cultivo._
+<!-- plantinha-de-commit:end -->
